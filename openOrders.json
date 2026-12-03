@@ -5,10 +5,14 @@
     "cancellation_reason": null,
     "bracket_order": null,
     "meta_data": {
-      "avg_exit_price": "3",
-      "cashflow": "-0.9",
+      "avg_exit_price": "2.857142857142857142857142857",
+      "cashflow": "-1",
       "entry_price": "19.42897196261682242990654205",
       "exit_price_with_size": [
+        {
+          "price": "2.00000000",
+          "size": "-5"
+        },
         {
           "price": "3.00000000",
           "size": "-30"
@@ -16,14 +20,18 @@
       ],
       "fills_pnl_with_margin": [
         {
+          "margin": "-0.9714485981308411214953271025",
+          "pnl": "0.87144859"
+        },
+        {
           "margin": "-5.828691588785046728971962615",
           "pnl": "4.92869158"
         }
       ],
       "ip": "2409:40e4:201a:73ac:8000::",
       "otc": false,
-      "pnl": "4.92869158",
-      "roe": "-84.55914170314429105135728834",
+      "pnl": "5.80014017",
+      "roe": "-85.29442056444685719783127068",
       "source": "mobile_app_android",
       "user_updated_at": "2026-12-03T14:14:12.809Z"
     },
@@ -65,8 +73,8 @@
     "side": "buy",
     "stop_price": null,
     "product_symbol": "P-ETH-1440-041226",
-    "unfilled_size": 183,
-    "average_fill_price": "3",
+    "unfilled_size": 178,
+    "average_fill_price": "2.857142857142857143",
     "reduce_only": true,
     "credits_used": "0",
     "product_id": 168492,
@@ -79,9 +87,9 @@
     "created_at": "2026-12-03T14:05:50.387345Z",
     "user_id": 21672861,
     "trail_amount": null,
-    "paid_commission": "0.03717",
+    "paid_commission": "0.0413",
     "bracket_take_profit_limit_price": null,
     "quote_size": null,
-    "updated_at": "2026-12-03T14:14:12.810346Z"
+    "updated_at": "2026-12-03T14:38:24.879109Z"
   }
 ]
