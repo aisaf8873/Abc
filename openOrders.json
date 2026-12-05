@@ -67,7 +67,7 @@
     "product_symbol": "C-ETH-1620-071226"
   },
   {
-    "updated_at": "2026-12-05T06:37:18.475670Z",
+    "updated_at": "2026-12-05T06:37:55.153142Z",
     "bracket_trail_amount": null,
     "bracket_order": null,
     "user_id": 21672861,
@@ -75,7 +75,7 @@
     "bracket_stop_loss_price": null,
     "quote_size": null,
     "credits_used": "0",
-    "average_fill_price": "69.75",
+    "average_fill_price": "69.915662650602409639",
     "margin_mode": "portfolio",
     "order_type": "limit_order",
     "stop_price": null,
@@ -108,10 +108,18 @@
       "contract_unit_currency": "BTC"
     },
     "meta_data": {
-      "avg_exit_price": "69.75",
-      "cashflow": "-3.906",
+      "avg_exit_price": "69.91566265060240963855421687",
+      "cashflow": "-11.606",
       "entry_price": "84.52820512820512820512820513",
       "exit_price_with_size": [
+        {
+          "price": "70.00000000",
+          "size": "-10"
+        },
+        {
+          "price": "70.00000000",
+          "size": "-100"
+        },
         {
           "price": "70.00000000",
           "size": "-55"
@@ -123,6 +131,14 @@
       ],
       "fills_pnl_with_margin": [
         {
+          "margin": "-0.8452820512820512820512820513",
+          "pnl": "0.14528205"
+        },
+        {
+          "margin": "-8.452820512820512820512820513",
+          "pnl": "1.45282051"
+        },
+        {
           "margin": "-4.649051282051282051282051282",
           "pnl": "0.79905128"
         },
@@ -133,14 +149,14 @@
       ],
       "ip": "2409:40e5:e:a33:8000::",
       "otc": false,
-      "pnl": "0.82757948",
-      "roe": "-17.48316432081538554874719408",
+      "pnl": "2.42568204",
+      "roe": "-17.28717933555492369282992553",
       "source": "mobile_app_android",
       "user_updated_at": "2026-12-05T06:23:32.436Z"
     },
     "client_order_id": null,
     "cancellation_reason": null,
-    "unfilled_size": 144,
+    "unfilled_size": 34,
     "limit_price": "70",
     "product_id": 169268,
     "size": 200,
@@ -155,7 +171,7 @@
     "side": "buy",
     "mmp": "disabled",
     "trail_amount": null,
-    "paid_commission": "0.1613178",
+    "paid_commission": "0.4793278",
     "bracket_stop_loss_limit_price": null,
     "product_symbol": "C-BTC-46200-051226"
   },
