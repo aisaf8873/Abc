@@ -1,6 +1,6 @@
 [
   {
-    "updated_at": "2026-12-05T10:39:52.486231Z",
+    "updated_at": "2026-12-05T10:40:16.455085Z",
     "paid_commission": "0",
     "unfilled_size": 100,
     "user_id": 21672861,
@@ -8,13 +8,14 @@
       "ip": "2401:4900:89b4:1a25:2ce2:5cfd:573a:cbd",
       "order_source": "place_order",
       "otc": false,
-      "source": "desktop"
+      "source": "desktop",
+      "user_updated_at": "2026-12-05T10:40:16.454Z"
     },
     "state": "open",
     "commission": "0",
     "average_fill_price": null,
     "credits_used": "0",
-    "limit_price": "200",
+    "limit_price": "150",
     "stop_price": null,
     "cancellation_reason": null,
     "bracket_stop_loss_price": null,
