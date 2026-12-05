@@ -1,37 +1,29 @@
 [
   {
-    "state": "open",
-    "stop_price": null,
-    "margin_mode": "portfolio",
     "unfilled_size": 200,
-    "side": "buy",
-    "stop_order_type": null,
-    "paid_commission": "0",
-    "cancellation_reason": null,
-    "product_id": 168988,
-    "bracket_order": null,
-    "reduce_only": true,
-    "updated_at": "2026-12-05T12:03:43.269681Z",
-    "time_in_force": "gtc",
+    "average_fill_price": null,
+    "credits_used": "0",
     "meta_data": {
       "ip": "2409:40e5:e:a33:8000::",
       "otc": false,
       "source": "mobile_app_android"
     },
-    "product_symbol": "C-ETH-1620-071226",
-    "bracket_trail_amount": null,
-    "client_order_id": null,
-    "bracket_stop_loss_price": null,
-    "credits_used": "0",
-    "user_id": 21672861,
-    "order_type": "limit_order",
-    "stop_trigger_method": null,
+    "state": "open",
+    "bracket_stop_loss_limit_price": null,
+    "product_id": 168988,
+    "limit_price": "2",
+    "commission": "0",
+    "time_in_force": "gtc",
+    "reduce_only": true,
+    "stop_order_type": null,
+    "paid_commission": "0",
+    "quote_size": null,
     "bracket_take_profit_price": null,
-    "mmp": "disabled",
-    "trail_amount": null,
-    "size": 200,
-    "average_fill_price": null,
-    "id": 1748299659,
+    "bracket_take_profit_limit_price": null,
+    "stop_price": null,
+    "margin_mode": "portfolio",
+    "updated_at": "2026-12-05T12:03:43.269681Z",
+    "cancellation_reason": null,
     "product": {
       "id": 168988,
       "symbol": "C-ETH-1620-071226",
@@ -59,103 +51,19 @@
       },
       "contract_unit_currency": "ETH"
     },
-    "commission": "0",
-    "created_at": "2026-12-05T12:03:43.269681Z",
-    "quote_size": null,
-    "limit_price": "2",
-    "bracket_stop_loss_limit_price": null,
-    "bracket_take_profit_limit_price": null
-  },
-  {
-    "state": "open",
-    "stop_price": null,
-    "margin_mode": "portfolio",
-    "unfilled_size": 328,
-    "side": "buy",
-    "stop_order_type": null,
-    "paid_commission": "0.303555",
-    "cancellation_reason": null,
-    "product_id": 169119,
-    "bracket_order": null,
-    "reduce_only": true,
-    "updated_at": "2026-12-05T12:08:03.066715Z",
-    "time_in_force": "gtc",
-    "meta_data": {
-      "avg_exit_price": "21",
-      "cashflow": "-7.35",
-      "entry_price": "70.00000000",
-      "exit_price_with_size": [
-        {
-          "price": "21.00000000",
-          "size": "-250"
-        },
-        {
-          "price": "21.00000000",
-          "size": "-100"
-        }
-      ],
-      "fills_pnl_with_margin": [
-        {
-          "margin": "-17.50000000000000000000000000",
-          "pnl": "12.25000000"
-        },
-        {
-          "margin": "-7.00000000000000000000000000",
-          "pnl": "4.90000000"
-        }
-      ],
-      "ip": "2409:40e5:e:a33:8000::",
-      "otc": false,
-      "pnl": "17.15",
-      "roe": "-70.0",
-      "source": "mobile_app_android"
-    },
-    "product_symbol": "C-BTC-49000-061226",
-    "bracket_trail_amount": null,
-    "client_order_id": null,
-    "bracket_stop_loss_price": null,
-    "credits_used": "0",
-    "user_id": 21672861,
-    "order_type": "limit_order",
-    "stop_trigger_method": null,
-    "bracket_take_profit_price": null,
-    "mmp": "disabled",
+    "size": 200,
+    "product_symbol": "C-ETH-1620-071226",
     "trail_amount": null,
-    "size": 678,
-    "average_fill_price": "21",
-    "id": 1748297776,
-    "product": {
-      "id": 169119,
-      "symbol": "C-BTC-49000-061226",
-      "tick_size": "0.1",
-      "quoting_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "underlying_asset": {
-        "symbol": "BTC",
-        "precision": 8,
-        "minimum_precision": 4
-      },
-      "contract_type": "call_options",
-      "contract_value": "0.001",
-      "notional_type": "vanilla",
-      "settling_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "spot_index": {
-        "symbol": ".DEXBTUSD"
-      },
-      "contract_unit_currency": "BTC"
-    },
-    "commission": "0",
-    "created_at": "2026-12-05T12:02:58.970492Z",
-    "quote_size": null,
-    "limit_price": "21",
-    "bracket_stop_loss_limit_price": null,
-    "bracket_take_profit_limit_price": null
+    "order_type": "limit_order",
+    "bracket_trail_amount": null,
+    "id": 1748299659,
+    "stop_trigger_method": null,
+    "bracket_stop_loss_price": null,
+    "mmp": "disabled",
+    "client_order_id": null,
+    "side": "buy",
+    "created_at": "2026-12-05T12:03:43.269681Z",
+    "bracket_order": null,
+    "user_id": 21672861
   }
 ]
