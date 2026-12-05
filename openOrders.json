@@ -77,12 +77,12 @@
       "otc": false,
       "pnl": "0",
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T14:43:30.205Z"
+      "user_updated_at": "2026-12-05T14:43:45.232Z"
     },
     "state": "open",
     "bracket_stop_loss_limit_price": null,
     "product_id": 169530,
-    "limit_price": 10,
+    "limit_price": 9.9,
     "commission": "0",
     "time_in_force": "gtc",
     "reduce_only": false,
@@ -93,7 +93,7 @@
     "bracket_take_profit_limit_price": null,
     "stop_price": null,
     "margin_mode": "portfolio",
-    "updated_at": "2026-12-05T14:43:30.206441Z",
+    "updated_at": "2026-12-05T14:43:45.232413Z",
     "cancellation_reason": null,
     "product": {
       "id": 169530,
@@ -146,12 +146,12 @@
       "order_source": "place_order",
       "otc": false,
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T14:43:21.794Z"
+      "user_updated_at": "2026-12-05T14:43:48.854Z"
     },
     "state": "open",
     "bracket_stop_loss_limit_price": null,
     "product_id": 168626,
-    "limit_price": 19,
+    "limit_price": 18.2,
     "commission": "0",
     "time_in_force": "gtc",
     "reduce_only": false,
@@ -162,7 +162,7 @@
     "bracket_take_profit_limit_price": null,
     "stop_price": null,
     "margin_mode": "portfolio",
-    "updated_at": "2026-12-05T14:43:21.794611Z",
+    "updated_at": "2026-12-05T14:43:48.855418Z",
     "cancellation_reason": null,
     "product": {
       "id": 168626,
