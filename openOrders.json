@@ -79,7 +79,7 @@
     "limit_price": "320",
     "bracket_stop_loss_price": null,
     "bracket_take_profit_price": null,
-    "paid_commission": "0.38170427",
+    "paid_commission": "0.43996734",
     "stop_price": null,
     "mmp": "disabled",
     "margin_mode": "portfolio",
@@ -113,10 +113,10 @@
       },
       "contract_unit_currency": "BTC"
     },
-    "unfilled_size": 28,
+    "unfilled_size": 17,
     "commission": "0",
     "quote_size": null,
-    "updated_at": "2026-12-05T08:13:39.460075Z",
+    "updated_at": "2026-12-05T08:14:07.542892Z",
     "size": 100,
     "bracket_take_profit_limit_price": null,
     "id": 1747536885,
@@ -124,9 +124,13 @@
     "created_at": "2026-12-05T08:00:47.738912Z",
     "meta_data": {
       "avg_exit_price": "320",
-      "cashflow": "-23.04",
+      "cashflow": "-26.56",
       "entry_price": "127.0740000000000000000000000",
       "exit_price_with_size": [
+        {
+          "price": "320.00000000",
+          "size": "-11"
+        },
         {
           "price": "320.00000000",
           "size": "-50"
@@ -141,6 +145,10 @@
         }
       ],
       "fills_pnl_with_margin": [
+        {
+          "margin": "-1.397814000000000000000000000",
+          "pnl": "-2.12218600"
+        },
         {
           "margin": "-6.353700000000000000000000000",
           "pnl": "-9.64630000"
@@ -157,7 +165,7 @@
       "ip": "2409:40e5:e:a33:c104:34ef:fea1:1fdc",
       "order_source": "place_order",
       "otc": false,
-      "pnl": "-13.890672",
+      "pnl": "-16.012858",
       "roe": "151.8217731400601224483371894",
       "source": "desktop"
     },
