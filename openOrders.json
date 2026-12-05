@@ -9,7 +9,7 @@
     "bracket_order": null,
     "average_fill_price": null,
     "stop_order_type": null,
-    "limit_price": "250",
+    "limit_price": "270",
     "bracket_stop_loss_price": null,
     "bracket_take_profit_price": null,
     "paid_commission": "0",
@@ -49,7 +49,7 @@
     "unfilled_size": 50,
     "commission": "0",
     "quote_size": null,
-    "updated_at": "2026-12-05T10:41:14.078324Z",
+    "updated_at": "2026-12-05T10:42:35.110530Z",
     "size": 50,
     "bracket_take_profit_limit_price": null,
     "id": 1747977972,
@@ -59,7 +59,8 @@
       "ip": "2401:4900:89b4:1a25:2ce2:5cfd:573a:cbd",
       "order_source": "place_order",
       "otc": false,
-      "source": "desktop"
+      "source": "desktop",
+      "user_updated_at": "2026-12-05T10:42:35.110Z"
     },
     "order_type": "limit_order",
     "stop_trigger_method": null,
