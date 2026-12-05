@@ -209,7 +209,7 @@
     "state": "open",
     "commission": "0",
     "side": "buy",
-    "updated_at": "2026-12-05T05:59:31.551377Z",
+    "updated_at": "2026-12-05T09:16:13.211370Z",
     "product": {
       "id": 169281,
       "symbol": "C-ETH-1430-051226",
@@ -238,12 +238,14 @@
       "contract_unit_currency": "ETH"
     },
     "product_id": 169281,
-    "paid_commission": "0",
+    "paid_commission": "0.0365092",
     "cancellation_reason": null,
     "meta_data": {
+      "cashflow": "-0.884",
       "ip": "2409:40e5:e:a33:8000::",
       "order_source": "place_order",
       "otc": false,
+      "pnl": "0",
       "source": "mobile_app_android"
     },
     "client_order_id": null,
@@ -255,7 +257,7 @@
     "trail_amount": null,
     "time_in_force": "gtc",
     "order_type": "limit_order",
-    "unfilled_size": 1000,
+    "unfilled_size": 948,
     "reduce_only": false,
     "bracket_take_profit_limit_price": null,
     "bracket_stop_loss_price": null,
@@ -265,7 +267,7 @@
     "stop_price": null,
     "id": 1747262073,
     "stop_order_type": null,
-    "average_fill_price": null,
+    "average_fill_price": "1.7",
     "quote_size": null,
     "bracket_trail_amount": null,
     "bracket_stop_loss_limit_price": null
