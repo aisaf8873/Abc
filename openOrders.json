@@ -218,7 +218,7 @@
     "product_id": 168626,
     "bracket_order": null,
     "reduce_only": false,
-    "updated_at": "2026-12-05T15:40:20.245213Z",
+    "updated_at": "2026-12-05T15:40:45.302372Z",
     "time_in_force": "gtc",
     "meta_data": {
       "cashflow": "93.548",
@@ -227,7 +227,7 @@
       "otc": false,
       "pnl": "0",
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T15:40:20.244Z"
+      "user_updated_at": "2026-12-05T15:40:45.301Z"
     },
     "product_symbol": "C-ETH-1360-061226",
     "bracket_trail_amount": null,
@@ -273,7 +273,7 @@
     "commission": "0",
     "created_at": "2026-12-05T14:18:22.824314Z",
     "quote_size": null,
-    "limit_price": 11.77,
+    "limit_price": 12.09,
     "bracket_stop_loss_limit_price": null,
     "bracket_take_profit_limit_price": null
   },
@@ -343,98 +343,6 @@
     "created_at": "2026-12-05T14:13:20.472922Z",
     "quote_size": null,
     "limit_price": "8.5",
-    "bracket_stop_loss_limit_price": null,
-    "bracket_take_profit_limit_price": null
-  },
-  {
-    "state": "open",
-    "stop_price": null,
-    "margin_mode": "portfolio",
-    "unfilled_size": 24,
-    "side": "buy",
-    "stop_order_type": null,
-    "paid_commission": "0.145376",
-    "cancellation_reason": null,
-    "product_id": 168988,
-    "bracket_order": null,
-    "reduce_only": true,
-    "updated_at": "2026-12-05T15:35:45.352107Z",
-    "time_in_force": "gtc",
-    "meta_data": {
-      "avg_exit_price": "2",
-      "cashflow": "-3.52",
-      "entry_price": "3.00000000",
-      "exit_price_with_size": [
-        {
-          "price": "2.00000000",
-          "size": "-100"
-        },
-        {
-          "price": "2.00000000",
-          "size": "-76"
-        }
-      ],
-      "fills_pnl_with_margin": [
-        {
-          "margin": "-3.00000000000000000000000000",
-          "pnl": "1.00000000"
-        },
-        {
-          "margin": "-2.28000000000000000000000000",
-          "pnl": "0.76000000"
-        }
-      ],
-      "ip": "2409:40e5:e:a33:8000::",
-      "otc": false,
-      "pnl": "1.76",
-      "roe": "-33.33333333333333333333333333",
-      "source": "mobile_app_android"
-    },
-    "product_symbol": "C-ETH-1620-071226",
-    "bracket_trail_amount": null,
-    "client_order_id": null,
-    "bracket_stop_loss_price": null,
-    "credits_used": "0",
-    "user_id": 21672861,
-    "order_type": "limit_order",
-    "stop_trigger_method": null,
-    "bracket_take_profit_price": null,
-    "mmp": "disabled",
-    "trail_amount": null,
-    "size": 200,
-    "average_fill_price": "2",
-    "id": 1748299659,
-    "product": {
-      "id": 168988,
-      "symbol": "C-ETH-1620-071226",
-      "tick_size": "0.01",
-      "quoting_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "underlying_asset": {
-        "symbol": "ETH",
-        "precision": 18,
-        "minimum_precision": 4
-      },
-      "contract_type": "call_options",
-      "contract_value": "0.01",
-      "notional_type": "vanilla",
-      "settling_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "spot_index": {
-        "symbol": ".DEETHUSD"
-      },
-      "contract_unit_currency": "ETH"
-    },
-    "commission": "0",
-    "created_at": "2026-12-05T12:03:43.269681Z",
-    "quote_size": null,
-    "limit_price": "2",
     "bracket_stop_loss_limit_price": null,
     "bracket_take_profit_limit_price": null
   }
