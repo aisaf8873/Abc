@@ -11,7 +11,7 @@
       "order_source": "place_order",
       "otc": false,
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T14:34:23.084Z"
+      "user_updated_at": "2026-12-05T14:35:13.702Z"
     },
     "stop_price": null,
     "mmp": "disabled",
@@ -24,7 +24,7 @@
     "bracket_order": null,
     "bracket_stop_loss_price": null,
     "margin_mode": "portfolio",
-    "updated_at": "2026-12-05T14:34:23.084705Z",
+    "updated_at": "2026-12-05T14:35:13.702590Z",
     "stop_order_type": null,
     "client_order_id": null,
     "product_symbol": "C-ETH-1390-061226",
@@ -36,7 +36,7 @@
     "id": 1748958797,
     "bracket_take_profit_limit_price": null,
     "time_in_force": "gtc",
-    "limit_price": 12.6,
+    "limit_price": "12.2",
     "product": {
       "id": 169530,
       "symbol": "C-ETH-1390-061226",
@@ -80,7 +80,7 @@
       "order_source": "place_order",
       "otc": false,
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T14:34:27.852Z"
+      "user_updated_at": "2026-12-05T14:35:14.845Z"
     },
     "stop_price": null,
     "mmp": "disabled",
@@ -93,7 +93,7 @@
     "bracket_order": null,
     "bracket_stop_loss_price": null,
     "margin_mode": "portfolio",
-    "updated_at": "2026-12-05T14:34:27.853018Z",
+    "updated_at": "2026-12-05T14:35:14.845567Z",
     "stop_order_type": null,
     "client_order_id": null,
     "product_symbol": "C-ETH-1360-061226",
@@ -105,7 +105,7 @@
     "id": 1748957122,
     "bracket_take_profit_limit_price": null,
     "time_in_force": "gtc",
-    "limit_price": 21.2,
+    "limit_price": 20.94,
     "product": {
       "id": 168626,
       "symbol": "C-ETH-1360-061226",
