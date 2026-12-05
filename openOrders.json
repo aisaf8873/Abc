@@ -169,9 +169,29 @@
     "commission": "0",
     "meta_data": {
       "avg_exit_price": "80",
-      "cashflow": "-1.36",
+      "cashflow": "-1.76",
       "entry_price": "100.00000000",
       "exit_price_with_size": [
+        {
+          "price": "80.00000000",
+          "size": "-1"
+        },
+        {
+          "price": "80.00000000",
+          "size": "-1"
+        },
+        {
+          "price": "80.00000000",
+          "size": "-1"
+        },
+        {
+          "price": "80.00000000",
+          "size": "-1"
+        },
+        {
+          "price": "80.00000000",
+          "size": "-1"
+        },
         {
           "price": "80.00000000",
           "size": "-1"
@@ -243,6 +263,26 @@
           "pnl": "0.02000000"
         },
         {
+          "margin": "-0.10000000000000000000000000",
+          "pnl": "0.02000000"
+        },
+        {
+          "margin": "-0.10000000000000000000000000",
+          "pnl": "0.02000000"
+        },
+        {
+          "margin": "-0.10000000000000000000000000",
+          "pnl": "0.02000000"
+        },
+        {
+          "margin": "-0.10000000000000000000000000",
+          "pnl": "0.02000000"
+        },
+        {
+          "margin": "-0.10000000000000000000000000",
+          "pnl": "0.02000000"
+        },
+        {
           "margin": "-0.80000000000000000000000000",
           "pnl": "0.16000000"
         },
@@ -257,7 +297,7 @@
       ],
       "ip": "2409:40e5:e:a33:8000::",
       "otc": false,
-      "pnl": "0.34",
+      "pnl": "0.44",
       "roe": "-20.0",
       "source": "mobile_app_android",
       "user_updated_at": "2026-12-05T03:54:58.092Z"
@@ -270,20 +310,20 @@
     "product_id": 169308,
     "order_type": "limit_order",
     "product_symbol": "P-BTC-42000-051226",
-    "unfilled_size": 540,
+    "unfilled_size": 535,
     "bracket_order": null,
     "bracket_take_profit_limit_price": null,
     "stop_trigger_method": null,
     "trail_amount": null,
     "side": "buy",
     "created_at": "2026-12-05T03:49:29.654546Z",
-    "updated_at": "2026-12-05T03:55:10.068355Z",
+    "updated_at": "2026-12-05T03:57:11.031131Z",
     "bracket_stop_loss_limit_price": null,
     "stop_price": null,
     "size": 557,
     "client_order_id": null,
     "credits_used": "0",
-    "paid_commission": "0.056168",
+    "paid_commission": "0.072688",
     "id": 1746929963,
     "cancellation_reason": null,
     "user_id": 21672861,
