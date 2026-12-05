@@ -69,7 +69,7 @@
     "order_type": "limit_order"
   },
   {
-    "updated_at": "2026-12-05T14:25:40.189271Z",
+    "updated_at": "2026-12-05T14:26:03.732789Z",
     "paid_commission": "0",
     "unfilled_size": 2000,
     "user_id": 21672861,
@@ -78,13 +78,13 @@
       "order_source": "place_order",
       "otc": false,
       "source": "mobile_app_android",
-      "user_updated_at": "2026-12-05T14:25:40.188Z"
+      "user_updated_at": "2026-12-05T14:26:03.732Z"
     },
     "state": "open",
     "commission": "0",
     "average_fill_price": null,
     "credits_used": "0",
-    "limit_price": "26.2",
+    "limit_price": "24.6",
     "stop_price": null,
     "cancellation_reason": null,
     "bracket_stop_loss_price": null,
