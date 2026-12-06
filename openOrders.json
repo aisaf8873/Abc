@@ -6,7 +6,7 @@
     "state": "open",
     "commission": "0",
     "side": "buy",
-    "updated_at": "2026-12-06T08:45:40.125656Z",
+    "updated_at": "2026-12-06T08:45:47.157416Z",
     "product": {
       "id": 168920,
       "symbol": "C-BTC-45200-061226",
@@ -35,12 +35,14 @@
       "contract_unit_currency": "BTC"
     },
     "product_id": 168920,
-    "paid_commission": "0",
+    "paid_commission": "0.02891",
     "cancellation_reason": null,
     "meta_data": {
+      "cashflow": "-0.7",
       "ip": "2409:40e4:25:9d98:8000::",
       "order_source": "place_order",
       "otc": false,
+      "pnl": "0",
       "source": "mobile_app_android"
     },
     "client_order_id": null,
@@ -52,7 +54,7 @@
     "trail_amount": null,
     "time_in_force": "gtc",
     "order_type": "limit_order",
-    "unfilled_size": 300,
+    "unfilled_size": 200,
     "reduce_only": false,
     "bracket_take_profit_limit_price": null,
     "bracket_stop_loss_price": null,
@@ -62,7 +64,7 @@
     "stop_price": null,
     "id": 1751304525,
     "stop_order_type": null,
-    "average_fill_price": null,
+    "average_fill_price": "7",
     "quote_size": null,
     "bracket_trail_amount": null,
     "bracket_stop_loss_limit_price": null
