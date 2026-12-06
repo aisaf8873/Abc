@@ -1,29 +1,55 @@
 [
   {
-    "updated_at": "2026-12-06T11:38:03.734601Z",
-    "paid_commission": "0",
-    "unfilled_size": 2000,
-    "user_id": 21672861,
+    "state": "open",
+    "stop_price": null,
+    "margin_mode": "portfolio",
+    "unfilled_size": 1645,
+    "side": "buy",
+    "stop_order_type": null,
+    "paid_commission": "0.5717985",
+    "cancellation_reason": null,
+    "product_id": 169362,
+    "bracket_order": null,
+    "reduce_only": true,
+    "updated_at": "2026-12-06T11:38:46.879774Z",
+    "time_in_force": "gtc",
     "meta_data": {
+      "avg_exit_price": "39",
+      "cashflow": "-13.845",
+      "entry_price": "40.00000000",
+      "exit_price_with_size": [
+        {
+          "price": "39.00000000",
+          "size": "-355"
+        }
+      ],
+      "fills_pnl_with_margin": [
+        {
+          "margin": "-14.20000000000000000000000000",
+          "pnl": "0.35500000"
+        }
+      ],
       "ip": "2409:40e4:25:9d98:8000::",
       "otc": false,
+      "pnl": "0.355",
+      "roe": "-2.500",
       "source": "mobile_app_android",
       "user_updated_at": "2026-12-06T11:38:03.734Z"
     },
-    "state": "open",
-    "commission": "0",
-    "average_fill_price": null,
-    "credits_used": "0",
-    "limit_price": "39",
-    "stop_price": null,
-    "cancellation_reason": null,
-    "bracket_stop_loss_price": null,
-    "bracket_take_profit_price": null,
     "product_symbol": "P-BTC-45000-061226",
+    "bracket_trail_amount": null,
     "client_order_id": null,
-    "stop_order_type": null,
-    "product_id": 169362,
-    "side": "buy",
+    "bracket_stop_loss_price": null,
+    "credits_used": "0",
+    "user_id": 21672861,
+    "order_type": "limit_order",
+    "stop_trigger_method": null,
+    "bracket_take_profit_price": null,
+    "mmp": "disabled",
+    "trail_amount": null,
+    "size": 2000,
+    "average_fill_price": "39",
+    "id": 1751771732,
     "product": {
       "id": 169362,
       "symbol": "P-BTC-45000-061226",
@@ -51,20 +77,11 @@
       },
       "contract_unit_currency": "BTC"
     },
-    "stop_trigger_method": null,
-    "quote_size": null,
-    "size": 2000,
-    "bracket_take_profit_limit_price": null,
-    "trail_amount": null,
-    "mmp": "disabled",
-    "bracket_stop_loss_limit_price": null,
-    "id": 1751771732,
-    "margin_mode": "portfolio",
-    "bracket_order": null,
-    "bracket_trail_amount": null,
+    "commission": "0",
     "created_at": "2026-12-06T11:37:13.240547Z",
-    "time_in_force": "gtc",
-    "reduce_only": true,
-    "order_type": "limit_order"
+    "quote_size": null,
+    "limit_price": "39",
+    "bracket_stop_loss_limit_price": null,
+    "bracket_take_profit_limit_price": null
   }
 ]
