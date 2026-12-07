@@ -7,6 +7,77 @@
     "bracket_stop_loss_limit_price": null,
     "trail_amount": null,
     "bracket_order": null,
+    "average_fill_price": "15.5",
+    "stop_order_type": null,
+    "limit_price": "16",
+    "bracket_stop_loss_price": null,
+    "bracket_take_profit_price": null,
+    "paid_commission": "0.07361725",
+    "stop_price": null,
+    "mmp": "disabled",
+    "margin_mode": "portfolio",
+    "cancellation_reason": null,
+    "product_id": 169095,
+    "side": "buy",
+    "product": {
+      "id": 169095,
+      "symbol": "C-BTC-49800-071226",
+      "tick_size": "0.1",
+      "quoting_asset": {
+        "symbol": "USD",
+        "precision": 8,
+        "minimum_precision": 2
+      },
+      "underlying_asset": {
+        "symbol": "BTC",
+        "precision": 8,
+        "minimum_precision": 4
+      },
+      "contract_type": "call_options",
+      "contract_value": "0.001",
+      "notional_type": "vanilla",
+      "settling_asset": {
+        "symbol": "USD",
+        "precision": 8,
+        "minimum_precision": 2
+      },
+      "spot_index": {
+        "symbol": ".DEXBTUSD"
+      },
+      "contract_unit_currency": "BTC"
+    },
+    "unfilled_size": 1385,
+    "commission": "0",
+    "quote_size": null,
+    "updated_at": "2026-12-07T09:05:37.877522Z",
+    "size": 1500,
+    "bracket_take_profit_limit_price": null,
+    "id": 1754861275,
+    "reduce_only": false,
+    "created_at": "2026-12-07T09:05:28.371609Z",
+    "meta_data": {
+      "cashflow": "-1.7825",
+      "ip": "2409:40e4:1312:77e1:8000::",
+      "order_source": "place_order",
+      "otc": false,
+      "pnl": "0",
+      "source": "mobile_app_android",
+      "user_updated_at": "2026-12-07T09:05:37.877Z"
+    },
+    "order_type": "limit_order",
+    "stop_trigger_method": null,
+    "product_symbol": "C-BTC-49800-071226",
+    "bracket_trail_amount": null,
+    "client_order_id": null
+  },
+  {
+    "credits_used": "0",
+    "state": "open",
+    "user_id": 21672861,
+    "time_in_force": "gtc",
+    "bracket_stop_loss_limit_price": null,
+    "trail_amount": null,
+    "bracket_order": null,
     "average_fill_price": null,
     "stop_order_type": null,
     "limit_price": "25",
@@ -64,77 +135,6 @@
     "order_type": "limit_order",
     "stop_trigger_method": null,
     "product_symbol": "C-BTC-50000-071226",
-    "bracket_trail_amount": null,
-    "client_order_id": null
-  },
-  {
-    "credits_used": "0",
-    "state": "open",
-    "user_id": 21672861,
-    "time_in_force": "gtc",
-    "bracket_stop_loss_limit_price": null,
-    "trail_amount": null,
-    "bracket_order": null,
-    "average_fill_price": "7.006211180124223602",
-    "stop_order_type": null,
-    "limit_price": "8",
-    "bracket_stop_loss_price": null,
-    "bracket_take_profit_price": null,
-    "paid_commission": "0.0465864",
-    "stop_price": null,
-    "mmp": "disabled",
-    "margin_mode": "portfolio",
-    "cancellation_reason": null,
-    "product_id": 168963,
-    "side": "buy",
-    "product": {
-      "id": 168963,
-      "symbol": "C-BTC-50200-071226",
-      "tick_size": "0.1",
-      "quoting_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "underlying_asset": {
-        "symbol": "BTC",
-        "precision": 8,
-        "minimum_precision": 4
-      },
-      "contract_type": "call_options",
-      "contract_value": "0.001",
-      "notional_type": "vanilla",
-      "settling_asset": {
-        "symbol": "USD",
-        "precision": 8,
-        "minimum_precision": 2
-      },
-      "spot_index": {
-        "symbol": ".DEXBTUSD"
-      },
-      "contract_unit_currency": "BTC"
-    },
-    "unfilled_size": 339,
-    "commission": "0",
-    "quote_size": null,
-    "updated_at": "2026-12-07T09:05:07.479277Z",
-    "size": 500,
-    "bracket_take_profit_limit_price": null,
-    "id": 1754839038,
-    "reduce_only": false,
-    "created_at": "2026-12-07T08:58:16.418625Z",
-    "meta_data": {
-      "cashflow": "-1.128",
-      "ip": "2409:40e4:1312:77e1:8000::",
-      "order_source": "place_order",
-      "otc": false,
-      "pnl": "0",
-      "source": "mobile_app_android",
-      "user_updated_at": "2026-12-07T09:00:56.527Z"
-    },
-    "order_type": "limit_order",
-    "stop_trigger_method": null,
-    "product_symbol": "C-BTC-50200-071226",
     "bracket_trail_amount": null,
     "client_order_id": null
   },
