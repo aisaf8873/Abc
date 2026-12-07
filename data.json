@@ -11,10 +11,10 @@
 "useBestBidAndAskAsMarketPrice":false,
 "useBestBidAsMarketPrice":true,
 "SmallAskRemover":10,
-"PriceChangeDiffForFunc3":{"1754755284":1,"1754802210":1},
-"marketPriceCorrectionForFunc3":{"1754755284":35,"1754802210":35},
-"filterSizeForFunc3":{"1754755284":50,"1754802210":50},
-"minTargetPriceToSellForFunc3":{"1754755284":25,"1754802210":20},
-"updateSellOrderIdList":[1754755284,1754802210],
+"PriceChangeDiffForFunc3":{"1754755284":1,"1754859454":1},
+"marketPriceCorrectionForFunc3":{"1754755284":35,"1754859454":35},
+"filterSizeForFunc3":{"1754755284":50,"1754859454":50},
+"minTargetPriceToSellForFunc3":{"1754755284":25,"1754859454":23},
+"updateSellOrderIdList":[1754755284,1754859454],
 "symbols":["P-ETH-1300-071226","P-BTC-47000-071226","C-BTC-50000-071226"]
 }
