@@ -2,7 +2,7 @@
   {
     "stop_order_type": null,
     "meta_data": {
-      "cashflow": "1.0713",
+      "cashflow": "1.0865",
       "ip": "2409:40e4:6d:7514:8000::",
       "order_source": "place_order",
       "otc": false,
@@ -16,7 +16,7 @@
     "bracket_order": null,
     "stop_trigger_method": null,
     "product_symbol": "P-ETH-1420-131226",
-    "unfilled_size": 3076,
+    "unfilled_size": 2924,
     "user_id": 21672861,
     "product_id": 170609,
     "order_type": "limit_order",
@@ -25,10 +25,10 @@
     "cancellation_reason": null,
     "margin_mode": "portfolio",
     "quote_size": null,
-    "updated_at": "2026-12-13T11:44:29.997743Z",
+    "updated_at": "2026-12-13T11:44:50.111482Z",
     "bracket_take_profit_price": null,
     "mmp": "disabled",
-    "paid_commission": "0.04424469",
+    "paid_commission": "0.04487245",
     "side": "sell",
     "product": {
       "id": 170609,
